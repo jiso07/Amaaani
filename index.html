@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>A Quiz Pour Mon Bébé d'Amour</title>
+<style>
+  body { font-family: Arial, sans-serif; background: #ffe6f0; color: #333; padding: 20px; }
+  h1 { color: #d6336c; text-align: center; }
+  .question { margin: 20px 0; }
+  .options { list-style: none; padding: 0; }
+  .options li { background: white; margin: 8px 0; padding: 10px; border-radius: 8px; cursor: pointer; border: 1px solid #d6336c; }
+  .options li:hover { background: #d6336c; color: white; }
+  .submit-btn { background: #d6336c; color: white; padding: 10px 20px; border: none; border-radius: 8px; cursor: pointer; font-size: 16px; margin-top: 20px; }
+  .result { margin-top: 20px; font-weight: bold; color: #d6336c; text-align: center; }
+</style>
+</head>
+<body>
+<h1>A Quiz Pour Mon Bébé d'Amour 💖</h1>
+
+<div class="question" id="q1">
+  <p>Welcome hbibiii lfeeen😍♥️</p>
+  <p>La date Li te9rihan bdina feha la relation dyalna</p>
+  <ul class="options">
+    <li data-answer="28/09">28/09</li>
+    <li data-answer="02/10">02/10</li>
+    <li data-answer="04/10">04/10</li>
+    <li data-answer="06/10">06/10</li>
+  </ul>
+  <p id="feedback1"></p>
+</div>
+
+<div class="question" id="q2">
+  <p>Awal 3tiraf direct kan binatna wach kan</p>
+  <ul class="options">
+    <li data-answer="Écrit">Écrit</li>
+    <li data-answer="Oral">Oral</li>
+  </ul>
+  <p id="feedback2"></p>
+</div>
+
+<div class="question" id="q3">
+  <p>Fen kanet leblasa</p>
+  <ul class="options">
+    <li data-answer="Train">Train</li>
+    <li data-answer="Bvt">Bvt</li>
+    <li data-answer="KNA Bara">KNA Bara</li>
+  </ul>
+  <p id="feedback3"></p>
+</div>
+
+<div class="question" id="q4">
+  <p>My love language for u was</p>
+  <ul class="options">
+    <li data-answer="Physical touch">Physical touch</li>
+    <li data-answer="Cooking">Cooking</li>
+    <li data-answer="Drawing">Drawing</li>
+  </ul>
+  <p id="feedback4"></p>
+</div>
+
+<div class="question" id="q5">
+  <p>Aktar haja khalatni n3rf Ra knbghik</p>
+  <ul class="options">
+    <li data-answer="Knfaker fik">Knfaker fik</li>
+    <li data-answer="Knbghi nb9a m3k">Knbghi nb9a m3k</li>
+    <li data-answer="Fch kn9isek">Fch kn9isek</li>
+    <li data-answer="Fach knchuf 3inik">Fach knchuf 3inik</li>
+  </ul>
+  <p id="feedback5"></p>
+</div>
+
+<div class="question" id="q6">
+  <p>How I feel safe more around u</p>
+  <ul class="options">
+    <li data-answer="Hold my hands">Hold my hands</li>
+    <li data-answer="Touch my hair">Touch my hair</li>
+    <li data-answer="N3as hdak wydi fydek">N3as hdak wydi fydek</li>
+    <li data-answer="Tfhamni wtsuportini">Tfhamni wtsuportini</li>
+  </ul>
+  <p id="feedback6"></p>
+</div>
+
+<div class="question" id="q7">
+  <p>N3as 7dak wydi fydek</p>
+  <ul class="options">
+    <li data-answer="Tedwi m3aya wtsuportini wtfhamni">Tedwi m3aya wtsuportini wtfhamni</li>
+    <li data-answer="T9is Li rasi wt9oli I'm with I">T9is Li rasi wt9oli I'm with I</li>
+  </ul>
+  <p id="feedback7"></p>
+</div>
+
+<div class="question" id="q8">
+  <p>Katkharbe9ni ktar when u</p>
+  <ul class="options">
+    <li data-answer="Kat9areb MNi bzaf w3ini ktjy f3inek">Kat9areb MNi bzaf w3ini ktjy f3inek</li>
+    <li data-answer="Kat9is dahri">Kat9is dahri</li>
+    <li data-answer="Katgoli chi haja eheem ms zwenaa bzaf">Katgoli chi haja eheem ms zwenaa bzaf</li>
+  </ul>
+  <p id="feedback8"></p>
+</div>
+
+<div class="question" id="q9">
+  <p>Kanbghi n9is ktaaar</p>
+  <ul class="options">
+    <li data-answer="ur hands">ur hands</li>
+    <li data-answer="ur lips">ur lips</li>
+    <li data-answer="sdiyeeer">sdiyeeer</li>
+  </ul>
+  <p id="feedback9"></p>
+</div>
+
+<div class="question" id="q10">
+  <p>Chno aktar haja kat3sbni</p>
+  <ul class="options">
+    <li data-answer="Fch katsecroli Wana hdak">Fch katsecroli Wana hdak</li>
+    <li data-answer="Makatbghich t9ra">Makatbghich t9ra</li>
+    <li data-answer="Katb9a dhak m3a drary and not me">Katb9a dhak m3a drary and not me</li>
+  </ul>
+  <p id="feedback10"></p>
+</div>
+
+<div class="question">
+  <p>رسالة ختام</p>
+  <p style="color:#d6336c; font-weight:bold; font-size:1.2em; text-align:center;">
+    Amaaniiii love u so much 🥺💗. Ur eyes ur personality Your manhood ur responsibility when ur my adult man when ur little baby habibyy🍼🐥 when ur happy ur mad just I'm obsessed and obsessed and obsessed ghzali kbidty♥️🥺 allah ykhalik liliiiii yarpyyyyy
+  </p>
+</div>
+
+<script>
+  const questions = document.querySelectorAll('.question');
+  questions.forEach(q => {
+    const options = q.querySelectorAll('.options li');
+    options.forEach(option => {
+      option.addEventListener('click', () => {
+        // Reset all options style for this question
+        options.forEach(o => {
+          o.style.backgroundColor = 'white';
+          o.style.color = '#333';
+        });
+        // Highlight selected option
+        option.style.backgroundColor = '#d6336c';
+        option.style.color = 'white';
+
+        const feedback = q.querySelector('p[id^="feedback"]');
+        if (!feedback) return;
+
+        // Feedback logic for the questions you wanted to modify
+        if (q.id === 'q2') {
+          if (option.dataset.answer === 'Écrit') {
+            feedback.textContent = 'Yaaay hbibti zwina 💌💗';
+          } else {
+            feedback.textContent = 'Nuuu hbibii, ma kanch oral 😭';
+          }
+        } else if (q.id === 'q4') {
+          if (option.dataset.answer === 'Cooking') {
+            feedback.textContent = 'Awww yes chef amour dyali 🍳💖';
+          } else {
+            feedback.textContent = 'Hmm close, but not the one 😢';
+          }
+        } else if (q.id === 'q5') {
+          if (option.dataset.answer === 'Fch kn9isek') {
+            feedback.textContent = 'Aywaaaa hbibtiii hadchi li kayn 💖🔥';
+          } else {
+            feedback.textContent = 'Hmmmm maشي هادي li bghit 🥺';
+          }
+        } else if (q.id === 'q6') {
+          if (option.dataset.answer === 'N3as hdak wydi fydek') {
+            feedback.textContent = 'Haaaaaah lovee li kaydiibni 🥺💞💞💞';
+          } else {
+            feedback.textContent = 'Nooo nooo safeti f n3as 7dak 😢';
+          }
+        } else {
+          // For all other questions, no feedback
+          feedback.textContent = '';
+        }
+      });
+    });
+  });
+</script>
+
+</body>
+  </html>
